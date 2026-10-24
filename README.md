@@ -3,6 +3,9 @@
 **Langues : Français · [English](README.en.md)**  
 **Statut affiché au catalogue : Production (statut du catalogue) · téléchargement à venir**
 
+**Documentation propriétaire — tous droits réservés.** Aucun réemploi hors des fonctions de GitHub n'est autorisé sans l'accord écrit des titulaires des droits. [Notice de droits](NOTICE.md).
+[Carte des produits Elyne Corp](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+
 Une IA personnelle Android conçue pour fonctionner sur l'appareil, avec mémoire continue, outils locaux et contrôle humain des actions sensibles.
 
 ## Capacités présentées
