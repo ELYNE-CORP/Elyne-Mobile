@@ -4,7 +4,7 @@
 **Catalog status: Production (catalog status) · download pending**
 
 **Proprietary documentation — all rights reserved.** No reuse beyond GitHub platform functions is authorized without the rights holders' written consent. [Rights notice](NOTICE.md).
-[Elyne Corp product map](https://github.com/deharoalexandre-cyber/deharoalexandre-cyber)
+[Elyne Corp product map](https://github.com/ELYNE-CORP#readme)
 
 A personal Android AI designed to run on-device, with continuous memory, local tools, and human approval for sensitive actions.
 
